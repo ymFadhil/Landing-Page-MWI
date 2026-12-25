@@ -33,9 +33,15 @@ $env:NEXT_PUBLIC_BASE_PATH = "/mwi/out"; npm run build; Remove-Item Env:NEXT_PUB
 
 ## GitHub Pages (test address)
 
-Every push to `main` builds and publishes the site through `.github/workflows/pages.yml`.
-In the repository, Settings > Pages > Source must be "GitHub Actions".
-Search engines are kept away until `NEXT_PUBLIC_NOINDEX` is removed from the workflow.
+https://ymfadhil.github.io/Landing-Page-MWI/
+
+```
+npm run deploy
+```
+
+This builds the site on your computer and pushes the finished files to the `main` branch, which GitHub Pages serves.
+The code lives on the `source` branch, so commit and push your edits there as well.
+Search engines are kept away until `NEXT_PUBLIC_NOINDEX` is removed from `scripts/deploy.mjs`.
 
 ## Build for the real domain
 

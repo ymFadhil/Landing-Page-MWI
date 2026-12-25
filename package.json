@@ -5,6 +5,7 @@
   "scripts": {
     "dev": "next dev -p 3210",
     "build": "next build",
+    "deploy": "node scripts/deploy.mjs",
     "preview": "node scripts/serve.mjs",
     "lint": "eslint src",
     "typecheck": "tsc --noEmit"
