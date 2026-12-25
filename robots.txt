@@ -1,0 +1,4 @@
+User-Agent: *
+Disallow: /
+
+Sitemap: https://ymfadhil.github.io/Landing-Page-MWI/sitemap.xml

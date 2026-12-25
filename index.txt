@@ -1,0 +1,38 @@
+1:"$Sreact.fragment"
+2:"/Landing-Page-MWI/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+6:"/Landing-Page-MWI/_next/static/chunks/2c_ii-hok-tuc.js"
+7:"/Landing-Page-MWI/_next/static/chunks/0rzmq5_65yb8f.js"
+8:I[72161,["$2","$6","$7"],"SiteNavigation"]
+9:I[92765,["$2","$6","$7"],"HeroExperience"]
+a:"CinematicFoodStory"
+b:I[88111,["$2","$6","$7"],"$a"]
+c:"MurtabakChallenge"
+d:I[49229,["$2","$6","$7"],"$c"]
+e:"InteractiveFoodMenu"
+f:I[36935,["$2","$6","$7"],"$e"]
+10:I[69275,["$2","$6","$7"],"MurtabakAnatomy"]
+11:I[69433,["$2","$6","$7"],"HeritageStory"]
+12:I[7393,["$2","$6","$7"],"FoodGallery"]
+13:I[88166,["$2","$6","$7"],"CustomerReviews"]
+14:"RestaurantLocation"
+15:I[99734,["$2","$6","$7"],"$14"]
+16:I[99734,["$2","$6","$7"],"SiteFooter"]
+17:I[91563,["$2","$6","$7"],"Motion"]
+18:I[97367,["$2"],"OutletBoundary"]
+19:"$Sreact.suspense"
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1e:"MetadataBoundary"
+1f:I[97367,["$2"],"$1e"]
+21:I[68027,["$2"],"default",1]
+:HL["/Landing-Page-MWI/_next/static/chunks/0kcj6zrdhb5wl.css","style"]
+:HL["/Landing-Page-MWI/_next/static/media/9d036f80216c14ee-s.p.3u4lli0-axodc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Landing-Page-MWI/_next/static/media/d8aeca813a9ab546-s.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+5:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$L8",null,{}],["$","main",null,{"children":[["$","$L9",null,{}],["$","$Lb",null,{}],["$","$Ld",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L15",null,{}]]}],["$","$L16",null,{}],["$","div",null,{"id":"curtain","aria-hidden":"true","children":[["$","i",null,{}],["$","i",null,{}]]}],["$","$L17",null,{}]],[["$","script","script-0",{"src":"/Landing-Page-MWI/_next/static/chunks/2c_ii-hok-tuc.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/Landing-Page-MWI/_next/static/chunks/0rzmq5_65yb8f.js","async":true,"nonce":"$undefined"}]],["$","$L18",null,{"children":["$","$19",null,{"name":"Next.MetadataOutlet","children":"$@1a"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Landing-Page-MWI/_next/static/chunks/0kcj6zrdhb5wl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/Landing-Page-MWI/_next/static/chunks/12zzghlqdi8c5.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en-MY","className":"bgeZla_variable uVtZbq_variable _2oTm7q_variable","children":["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Restaurant\",\"name\":\"Murtabak Wan Istimewa\",\"url\":\"https://ymfadhil.github.io/Landing-Page-MWI\",\"slogan\":\"A Legacy Wrapped in Every Bite.\",\"servesCuisine\":\"Malaysian\",\"foundingDate\":\"1970\",\"hasMenu\":\"https://ymfadhil.github.io/Landing-Page-MWI/#menu\"}"}}]]}]}]]}],"p":false,"v":null},"c":"$Q5"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":"$L1d"}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$19",null,{"name":"Next.Metadata","children":"$L20"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$21",[["$","link","0",{"rel":"stylesheet","href":"/Landing-Page-MWI/_next/static/chunks/0kcj6zrdhb5wl.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"9THKW7iQgxMSitgzAjzz4"}
+1d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#21150F"}]]
+22:I[27201,["$2"],"IconMark"]
+1a:null
+20:[["$","title","0",{"children":"Murtabak Wan Istimewa | Murtabak & Roti John in Ipoh"}],["$","meta","1",{"name":"description","content":"Murtabak, Roti John and Wrap John in Ipoh, Perak. See the menu, order through WhatsApp or get directions to Murtabak Wan Istimewa."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://ymfadhil.github.io/Landing-Page-MWI/"}],["$","meta","4",{"property":"og:title","content":"Murtabak Wan Istimewa | Murtabak & Roti John in Ipoh"}],["$","meta","5",{"property":"og:description","content":"Murtabak, Roti John and Wrap John in Ipoh, Perak. See the menu, order through WhatsApp or get directions to Murtabak Wan Istimewa."}],["$","meta","6",{"property":"og:url","content":"https://ymfadhil.github.io/Landing-Page-MWI/"}],["$","meta","7",{"property":"og:site_name","content":"Murtabak Wan Istimewa"}],["$","meta","8",{"property":"og:locale","content":"en_MY"}],["$","meta","9",{"property":"og:image","content":"https://ymfadhil.github.io/Landing-Page-MWI/assets/brand/share.jpg"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"Murtabak Wan Istimewa, a murtabak stall lit up at night"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"Murtabak Wan Istimewa | Murtabak & Roti John in Ipoh"}],["$","meta","16",{"name":"twitter:description","content":"Murtabak, Roti John and Wrap John in Ipoh, Perak. See the menu, order through WhatsApp or get directions to Murtabak Wan Istimewa."}],["$","meta","17",{"name":"twitter:image","content":"https://ymfadhil.github.io/Landing-Page-MWI/assets/brand/share.jpg"}],["$","link","18",{"rel":"icon","href":"/Landing-Page-MWI/assets/brand/icon-48.png"}],["$","link","19",{"rel":"apple-touch-icon","href":"/Landing-Page-MWI/assets/brand/icon-180.png"}],["$","$L22","20",{}]]
