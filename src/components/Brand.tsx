@@ -18,12 +18,7 @@ export function Logo({ className }: { className?: string }) {
   return <img className={className} src={asset("/assets/brand/logo.webp")} alt={`${site.name}, since ${site.since}. Logo with a drawn portrait of a man in a cap and apron`} width={697} height={372} />;
 }
 
-/** Same logo for dark backgrounds: portrait on an ivory tile, lettering reversed out in ivory. */
+/** The logo's lettering in ivory, for dark backgrounds. */
 export function LogoOnDark() {
-  return (
-    <span className="wordmark" aria-hidden="true">
-      <span className="face"><img src={asset("/assets/brand/icon-180.png")} alt="" width={180} height={180} /></span>
-      <img className="lettering" src={asset("/assets/brand/wordmark-light.webp")} alt="" width={406} height={148} />
-    </span>
-  );
+  return <img className="lettering" src={asset("/assets/brand/wordmark-light.webp")} alt="" width={406} height={140} />;
 }
